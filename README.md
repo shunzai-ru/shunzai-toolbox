@@ -6,9 +6,10 @@
 | Tool | 用途 |
 |---|---|
 | ip_purity.py | 查出口IP纯净度：proxy/hosting标记、运营商、粗评分 |
-| Russian Stress Marker | 俄语多音节词重音标记（规划中） |
-| EAC Checklist | EAC认证材料清单（规划中） |
-| PCBA Inquiry Template | PCBA询价模板中俄双语（规划中） |
+| roulette_calc.py | 轮盘追号计算：可追把数、花费与至少中一次概率 |
+| fx.py | 汇率换算（如 RUB→CNY） |
+| EAC_CHECKLIST.md | EAC认证材料清单 |
+| PCBA_INQUIRY.md | PCBA询价模板（中俄双语） |
 
 ## Usage
 `python3 ip_purity.py [IP]` 不填IP查本机出口。持续更新中。
